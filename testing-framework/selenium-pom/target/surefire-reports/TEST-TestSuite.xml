@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="88.45" tests="6" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="27"/>
+    <property name="webdriver.chrome.driver" value="/Users/kirthishshetty/.cache/selenium/chromedriver/mac-arm64/158.0.8127.107/chromedriver"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/kirthishshetty/Desktop/Software Testing/Wallet-sotware-testing/testing-framework/selenium-pom/target/test-classes:/Users/kirthishshetty/Desktop/Software Testing/Wallet-sotware-testing/testing-framework/selenium-pom/target/classes:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-java/4.15.0/selenium-java-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-api/4.15.0/selenium-api-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.15.0/selenium-chrome-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.15.0/selenium-chromium-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-json/4.15.0/selenium-json-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.15.0/selenium-manager-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v117/4.15.0/selenium-devtools-v117-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v118/4.15.0/selenium-devtools-v118-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v119/4.15.0/selenium-devtools-v119-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.15.0/selenium-devtools-v85-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.15.0/selenium-edge-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.15.0/selenium-firefox-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-http/4.15.0/selenium-http-4.15.0.jar:/Users/kirthishshetty/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.15.0/selenium-ie-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.15.0/selenium-remote-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar:/Users/kirthishshetty/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/Users/kirthishshetty/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/kirthishshetty/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/kirthishshetty/.m2/repository/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar:/Users/kirthishshetty/.m2/repository/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar:/Users/kirthishshetty/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-api/1.28.0/opentelemetry-api-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-context/1.28.0/opentelemetry-context-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.28.0/opentelemetry-exporter-logging-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.28.0/opentelemetry-sdk-metrics-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.28.0-alpha/opentelemetry-extension-incubator-1.28.0-alpha.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.28.0/opentelemetry-sdk-logs-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.28.0/opentelemetry-sdk-common-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.28.0/opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.28.0/opentelemetry-sdk-extension-autoconfigure-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.28.0-alpha/opentelemetry-api-events-1.28.0-alpha.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.28.0/opentelemetry-sdk-trace-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.28.0/opentelemetry-sdk-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-semconv/1.28.0-alpha/opentelemetry-semconv-1.28.0-alpha.jar:/Users/kirthishshetty/.m2/repository/net/bytebuddy/byte-buddy/1.14.5/byte-buddy-1.14.5.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-os/4.15.0/selenium-os-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.15.0/selenium-safari-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-support/4.15.0/selenium-support-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/testng/testng/7.8.0/testng-7.8.0.jar:/Users/kirthishshetty/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/kirthishshetty/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/kirthishshetty/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/Users/kirthishshetty/.m2/repository/com/aventstack/extentreports/5.1.1/extentreports-5.1.1.jar:/Users/kirthishshetty/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/kirthishshetty/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/kirthishshetty/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/kirthishshetty/.m2/repository/org/projectlombok/lombok/1.18.26/lombok-1.18.26.jar:/Users/kirthishshetty/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/kirthishshetty/.m2/repository/org/apache/logging/log4j/log4j-api/2.20.0/log4j-api-2.20.0.jar:/Users/kirthishshetty/.m2/repository/org/apache/logging/log4j/log4j-core/2.20.0/log4j-core-2.20.0.jar:/Users/kirthishshetty/.m2/repository/commons-io/commons-io/2.13.0/commons-io-2.13.0.jar:/Users/kirthishshetty/.m2/repository/io/github/bonigarcia/webdrivermanager/5.6.0/webdrivermanager-5.6.0.jar:/Users/kirthishshetty/.m2/repository/com/github/docker-java/docker-java/3.3.3/docker-java-3.3.3.jar:/Users/kirthishshetty/.m2/repository/com/github/docker-java/docker-java-core/3.3.3/docker-java-core-3.3.3.jar:/Users/kirthishshetty/.m2/repository/com/github/docker-java/docker-java-api/3.3.3/docker-java-api-3.3.3.jar:/Users/kirthishshetty/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/kirthishshetty/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/kirthishshetty/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/kirthishshetty/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.75/bcpkix-jdk18on-1.75.jar:/Users/kirthishshetty/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.75/bcprov-jdk18on-1.75.jar:/Users/kirthishshetty/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.75/bcutil-jdk18on-1.75.jar:/Users/kirthishshetty/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/kirthishshetty/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.3/docker-java-transport-httpclient5-3.3.3.jar:/Users/kirthishshetty/.m2/repository/com/github/docker-java/docker-java-transport/3.3.3/docker-java-transport-3.3.3.jar:/Users/kirthishshetty/.m2/repository/net/java/dev/jna/jna/5.12.1/jna-5.12.1.jar:/Users/kirthishshetty/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/kirthishshetty/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar:/Users/kirthishshetty/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar:/Users/kirthishshetty/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/kirthishshetty/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/kirthishshetty/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="27"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/temurin-27.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/kirthishshetty/Desktop/Software Testing/Wallet-sotware-testing/testing-framework/selenium-pom/target/surefire/surefirebooter-20261211111117539_3.jar /Users/kirthishshetty/Desktop/Software Testing/Wallet-sotware-testing/testing-framework/selenium-pom/target/surefire 2026-12-11T11-11-17_496-jvmRun1 surefire-20261211111117539_1tmp surefire_0-20261211111117539_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/kirthishshetty/Desktop/Software Testing/Wallet-sotware-testing/testing-framework/selenium-pom/target/test-classes:/Users/kirthishshetty/Desktop/Software Testing/Wallet-sotware-testing/testing-framework/selenium-pom/target/classes:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-java/4.15.0/selenium-java-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-api/4.15.0/selenium-api-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.15.0/selenium-chrome-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.15.0/selenium-chromium-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-json/4.15.0/selenium-json-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.15.0/selenium-manager-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v117/4.15.0/selenium-devtools-v117-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v118/4.15.0/selenium-devtools-v118-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v119/4.15.0/selenium-devtools-v119-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.15.0/selenium-devtools-v85-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.15.0/selenium-edge-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.15.0/selenium-firefox-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-http/4.15.0/selenium-http-4.15.0.jar:/Users/kirthishshetty/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.15.0/selenium-ie-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.15.0/selenium-remote-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar:/Users/kirthishshetty/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/Users/kirthishshetty/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/kirthishshetty/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/kirthishshetty/.m2/repository/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar:/Users/kirthishshetty/.m2/repository/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar:/Users/kirthishshetty/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-api/1.28.0/opentelemetry-api-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-context/1.28.0/opentelemetry-context-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.28.0/opentelemetry-exporter-logging-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.28.0/opentelemetry-sdk-metrics-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.28.0-alpha/opentelemetry-extension-incubator-1.28.0-alpha.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.28.0/opentelemetry-sdk-logs-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.28.0/opentelemetry-sdk-common-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.28.0/opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.28.0/opentelemetry-sdk-extension-autoconfigure-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.28.0-alpha/opentelemetry-api-events-1.28.0-alpha.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.28.0/opentelemetry-sdk-trace-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.28.0/opentelemetry-sdk-1.28.0.jar:/Users/kirthishshetty/.m2/repository/io/opentelemetry/opentelemetry-semconv/1.28.0-alpha/opentelemetry-semconv-1.28.0-alpha.jar:/Users/kirthishshetty/.m2/repository/net/bytebuddy/byte-buddy/1.14.5/byte-buddy-1.14.5.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-os/4.15.0/selenium-os-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.15.0/selenium-safari-driver-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/seleniumhq/selenium/selenium-support/4.15.0/selenium-support-4.15.0.jar:/Users/kirthishshetty/.m2/repository/org/testng/testng/7.8.0/testng-7.8.0.jar:/Users/kirthishshetty/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/kirthishshetty/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/kirthishshetty/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/Users/kirthishshetty/.m2/repository/com/aventstack/extentreports/5.1.1/extentreports-5.1.1.jar:/Users/kirthishshetty/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/kirthishshetty/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/kirthishshetty/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/kirthishshetty/.m2/repository/org/projectlombok/lombok/1.18.26/lombok-1.18.26.jar:/Users/kirthishshetty/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/kirthishshetty/.m2/repository/org/apache/logging/log4j/log4j-api/2.20.0/log4j-api-2.20.0.jar:/Users/kirthishshetty/.m2/repository/org/apache/logging/log4j/log4j-core/2.20.0/log4j-core-2.20.0.jar:/Users/kirthishshetty/.m2/repository/commons-io/commons-io/2.13.0/commons-io-2.13.0.jar:/Users/kirthishshetty/.m2/repository/io/github/bonigarcia/webdrivermanager/5.6.0/webdrivermanager-5.6.0.jar:/Users/kirthishshetty/.m2/repository/com/github/docker-java/docker-java/3.3.3/docker-java-3.3.3.jar:/Users/kirthishshetty/.m2/repository/com/github/docker-java/docker-java-core/3.3.3/docker-java-core-3.3.3.jar:/Users/kirthishshetty/.m2/repository/com/github/docker-java/docker-java-api/3.3.3/docker-java-api-3.3.3.jar:/Users/kirthishshetty/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/kirthishshetty/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/kirthishshetty/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/kirthishshetty/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.75/bcpkix-jdk18on-1.75.jar:/Users/kirthishshetty/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.75/bcprov-jdk18on-1.75.jar:/Users/kirthishshetty/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.75/bcutil-jdk18on-1.75.jar:/Users/kirthishshetty/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/kirthishshetty/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.3/docker-java-transport-httpclient5-3.3.3.jar:/Users/kirthishshetty/.m2/repository/com/github/docker-java/docker-java-transport/3.3.3/docker-java-transport-3.3.3.jar:/Users/kirthishshetty/.m2/repository/net/java/dev/jna/jna/5.12.1/jna-5.12.1.jar:/Users/kirthishshetty/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/kirthishshetty/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar:/Users/kirthishshetty/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar:/Users/kirthishshetty/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/kirthishshetty/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/kirthishshetty/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/kirthishshetty"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-09-15"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/temurin-27.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/kirthishshetty/Desktop/Software Testing/Wallet-sotware-testing/testing-framework/selenium-pom"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/kirthishshetty/Desktop/Software Testing/Wallet-sotware-testing/testing-framework/selenium-pom/target/surefire/surefirebooter-20261211111117539_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="27+35"/>
+    <property name="user.name" value="kirthishshetty"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.6.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-27+35"/>
+    <property name="localRepository" value="/Users/kirthishshetty/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/3n/36l7wdc97pb53v2stlpcj5z40000gn/T/"/>
+    <property name="java.version" value="27"/>
+    <property name="user.dir" value="/Users/kirthishshetty/Desktop/Software Testing/Wallet-sotware-testing/testing-framework/selenium-pom"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/kirthishshetty/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="27+35"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="71.0"/>
+  </properties>
+  <testcase name="testUserRegistration" classname="com.expensetracker.tests.ExpenseTrackerTests" time="3.836">
+    <system-out><![CDATA[2026-12-11 11:11:18 INFO  BaseTest:35 - ============================================
+2026-12-11 11:11:18 INFO  BaseTest:36 - Test Suite Execution Started
+2026-12-11 11:11:18 INFO  BaseTest:37 - ============================================
+2026-12-11 11:11:18 INFO  BaseTest:43 - Setting up test class: ExpenseTrackerTests
+2026-12-11 11:11:18 INFO  BaseTest:48 - ============================================
+2026-12-11 11:11:18 INFO  BaseTest:49 - Starting test: testUserRegistration
+2026-12-11 11:11:18 INFO  BaseTest:50 - ============================================
+2026-12-11 11:11:20 INFO  DriverManager:29 - WebDriver initialized for browser: chrome
+2026-12-11 11:11:21 DEBUG BasePage:101 - Page loaded completely
+2026-12-11 11:11:21 INFO  BasePage:46 - Navigated to register page: http://localhost:3000/register
+2026-12-11 11:11:21 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (a353296d422bc8753b52129054142069)] -> id: username]
+2026-12-11 11:11:21 INFO  BasePage:61 - Entered text 'TestUser_1796967680837' into element: [[ChromeDriver: chrome on mac (a353296d422bc8753b52129054142069)] -> id: username]
+2026-12-11 11:11:21 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (a353296d422bc8753b52129054142069)] -> id: email]
+2026-12-11 11:11:22 INFO  BasePage:61 - Entered text 'testuser1796967680837@test.com' into element: [[ChromeDriver: chrome on mac (a353296d422bc8753b52129054142069)] -> id: email]
+2026-12-11 11:11:22 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (a353296d422bc8753b52129054142069)] -> id: password]
+2026-12-11 11:11:22 INFO  BasePage:61 - Entered text 'Test@123' into element: [[ChromeDriver: chrome on mac (a353296d422bc8753b52129054142069)] -> id: password]
+2026-12-11 11:11:22 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (a353296d422bc8753b52129054142069)] -> css selector: button[type='submit']]
+2026-12-11 11:11:22 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (a353296d422bc8753b52129054142069)] -> css selector: button[type='submit']]
+2026-12-11 11:11:22 INFO  BasePage:78 - Clicked register button
+2026-12-11 11:11:24 INFO  BaseTest:45 - User registered: TestUser_1796967680837
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Dec 11, 2026 11:11:20 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 11, 2026 11:11:20 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.109. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testLoginWithValidCredentials" classname="com.expensetracker.tests.ExpenseTrackerTests" time="3.566">
+    <system-out><![CDATA[2026-12-11 11:11:24 INFO  ScreenshotUtil:42 - Screenshot captured: screenshots/testUserRegistration_PASSED_20261211_111124.png
+2026-12-11 11:11:24 INFO  BaseTest:93 - Test Passed: testUserRegistration
+2026-12-11 11:11:24 INFO  DriverManager:93 - WebDriver closed and removed
+2026-12-11 11:11:24 INFO  BaseTest:102 - Browser closed for test: testUserRegistration
+2026-12-11 11:11:24 INFO  BaseTest:103 - ============================================
+2026-12-11 11:11:24 INFO  BaseTest:48 - ============================================
+2026-12-11 11:11:24 INFO  BaseTest:49 - Starting test: testLoginWithValidCredentials
+2026-12-11 11:11:24 INFO  BaseTest:50 - ============================================
+2026-12-11 11:11:25 INFO  DriverManager:29 - WebDriver initialized for browser: chrome
+2026-12-11 11:11:25 DEBUG BasePage:101 - Page loaded completely
+2026-12-11 11:11:25 INFO  BasePage:40 - Navigated to login page: http://localhost:3000
+2026-12-11 11:11:25 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (b0dc4e708af5a23bf392da51ad242dd7)] -> id: email]
+2026-12-11 11:11:26 INFO  BasePage:61 - Entered text 'kirthishshetty@gmail.com' into element: [[ChromeDriver: chrome on mac (b0dc4e708af5a23bf392da51ad242dd7)] -> id: email]
+2026-12-11 11:11:26 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (b0dc4e708af5a23bf392da51ad242dd7)] -> id: password]
+2026-12-11 11:11:26 INFO  BasePage:61 - Entered text 'Kir@9560' into element: [[ChromeDriver: chrome on mac (b0dc4e708af5a23bf392da51ad242dd7)] -> id: password]
+2026-12-11 11:11:26 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (b0dc4e708af5a23bf392da51ad242dd7)] -> css selector: button[type='submit']]
+2026-12-11 11:11:26 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (b0dc4e708af5a23bf392da51ad242dd7)] -> css selector: button[type='submit']]
+2026-12-11 11:11:26 INFO  BasePage:64 - Clicked login button
+2026-12-11 11:11:29 INFO  BaseTest:78 - Login test passed for user: kirthishshetty@gmail.com
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:11:24 AM org.openqa.selenium.os.ExternalProcess$Builder lambda$start$0
+WARNING: failed to copy the output of process 55879
+java.io.IOException: Stream closed
+	at java.base/java.io.BufferedInputStream.ensureOpen(BufferedInputStream.java:207)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:379)
+	at java.base/java.io.InputStream.transferTo(InputStream.java:795)
+	at java.base/java.io.BufferedInputStream.transferTo(BufferedInputStream.java:554)
+	at org.openqa.selenium.os.ExternalProcess$Builder.lambda$start$0(ExternalProcess.java:209)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+
+Dec 11, 2026 11:11:25 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 11, 2026 11:11:25 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.109. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testAddExpense" classname="com.expensetracker.tests.ExpenseTrackerTests" time="15.982">
+    <system-out><![CDATA[2026-12-11 11:11:29 INFO  ScreenshotUtil:42 - Screenshot captured: screenshots/testLoginWithValidCredentials_PASSED_20261211_111129.png
+2026-12-11 11:11:29 INFO  BaseTest:93 - Test Passed: testLoginWithValidCredentials
+2026-12-11 11:11:29 INFO  DriverManager:93 - WebDriver closed and removed
+2026-12-11 11:11:29 INFO  BaseTest:102 - Browser closed for test: testLoginWithValidCredentials
+2026-12-11 11:11:29 INFO  BaseTest:103 - ============================================
+2026-12-11 11:11:29 INFO  BaseTest:48 - ============================================
+2026-12-11 11:11:29 INFO  BaseTest:49 - Starting test: testAddExpense
+2026-12-11 11:11:29 INFO  BaseTest:50 - ============================================
+2026-12-11 11:11:30 INFO  DriverManager:29 - WebDriver initialized for browser: chrome
+2026-12-11 11:11:30 DEBUG BasePage:101 - Page loaded completely
+2026-12-11 11:11:30 INFO  BasePage:40 - Navigated to login page: http://localhost:3000
+2026-12-11 11:11:30 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: email]
+2026-12-11 11:11:30 INFO  BasePage:61 - Entered text 'kirthishshetty@gmail.com' into element: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: email]
+2026-12-11 11:11:30 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: password]
+2026-12-11 11:11:30 INFO  BasePage:61 - Entered text 'Kir@9560' into element: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: password]
+2026-12-11 11:11:30 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> css selector: button[type='submit']]
+2026-12-11 11:11:30 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> css selector: button[type='submit']]
+2026-12-11 11:11:30 INFO  BasePage:64 - Clicked login button
+2026-12-11 11:11:32 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> css selector: a.action-btn]
+2026-12-11 11:11:42 INFO  BasePage:51 - Clicked on element: Proxy element for: DefaultElementLocator 'By.cssSelector: a.action-btn'
+2026-12-11 11:11:42 INFO  BasePage:67 - Clicked Add Expense button
+2026-12-11 11:11:43 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: title]
+2026-12-11 11:11:43 INFO  BasePage:61 - Entered text 'Test Expense - 1796967703676' into element: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: title]
+2026-12-11 11:11:43 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: amount]
+2026-12-11 11:11:43 INFO  BasePage:61 - Entered text '150.00' into element: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: amount]
+2026-12-11 11:11:43 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: category]
+2026-12-11 11:11:43 INFO  BasePage:79 - Selected category: Food
+2026-12-11 11:11:43 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: date]
+2026-12-11 11:11:43 INFO  BasePage:61 - Entered text '2024-12-08' into element: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: date]
+2026-12-11 11:11:43 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: description]
+2026-12-11 11:11:43 INFO  BasePage:61 - Entered text 'Test expense for automation' into element: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> id: description]
+2026-12-11 11:11:43 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> css selector: button[type='submit']]
+2026-12-11 11:11:43 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (163897bd0642a4d848917a9354337b1f)] -> css selector: button[type='submit']]
+2026-12-11 11:11:43 INFO  BasePage:104 - Clicked submit button
+2026-12-11 11:11:43 INFO  BasePage:118 - Added expense: Test Expense - 1796967703676
+2026-12-11 11:11:45 INFO  BaseTest:127 - Expense added: Test Expense - 1796967703676 - Amount: $150.00
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:11:30 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 11, 2026 11:11:30 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.109. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDashboardStatistics" classname="com.expensetracker.tests.ExpenseTrackerTests" time="3.574">
+    <system-out><![CDATA[2026-12-11 11:11:46 INFO  ScreenshotUtil:42 - Screenshot captured: screenshots/testAddExpense_PASSED_20261211_111145.png
+2026-12-11 11:11:46 INFO  BaseTest:93 - Test Passed: testAddExpense
+2026-12-11 11:11:46 INFO  DriverManager:93 - WebDriver closed and removed
+2026-12-11 11:11:46 INFO  BaseTest:102 - Browser closed for test: testAddExpense
+2026-12-11 11:11:46 INFO  BaseTest:103 - ============================================
+2026-12-11 11:11:46 INFO  BaseTest:48 - ============================================
+2026-12-11 11:11:46 INFO  BaseTest:49 - Starting test: testDashboardStatistics
+2026-12-11 11:11:46 INFO  BaseTest:50 - ============================================
+2026-12-11 11:11:46 INFO  DriverManager:29 - WebDriver initialized for browser: chrome
+2026-12-11 11:11:46 DEBUG BasePage:101 - Page loaded completely
+2026-12-11 11:11:46 INFO  BasePage:40 - Navigated to login page: http://localhost:3000
+2026-12-11 11:11:47 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (ad77edc12e02bd8e3bf32107d4177371)] -> id: email]
+2026-12-11 11:11:47 INFO  BasePage:61 - Entered text 'kirthishshetty@gmail.com' into element: [[ChromeDriver: chrome on mac (ad77edc12e02bd8e3bf32107d4177371)] -> id: email]
+2026-12-11 11:11:47 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (ad77edc12e02bd8e3bf32107d4177371)] -> id: password]
+2026-12-11 11:11:47 INFO  BasePage:61 - Entered text 'Kir@9560' into element: [[ChromeDriver: chrome on mac (ad77edc12e02bd8e3bf32107d4177371)] -> id: password]
+2026-12-11 11:11:47 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (ad77edc12e02bd8e3bf32107d4177371)] -> css selector: button[type='submit']]
+2026-12-11 11:11:47 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (ad77edc12e02bd8e3bf32107d4177371)] -> css selector: button[type='submit']]
+2026-12-11 11:11:47 INFO  BasePage:64 - Clicked login button
+2026-12-11 11:11:50 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (ad77edc12e02bd8e3bf32107d4177371)] -> css selector: h1.dashboard-title]
+2026-12-11 11:11:50 DEBUG BasePage:101 - Page loaded completely
+2026-12-11 11:11:50 INFO  BaseTest:167 - Dashboard statistics test passed
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:11:46 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 11, 2026 11:11:46 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.109. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testUpdateExpense" classname="com.expensetracker.tests.ExpenseTrackerTests" time="21.812">
+    <system-out><![CDATA[2026-12-11 11:11:50 INFO  ScreenshotUtil:42 - Screenshot captured: screenshots/testDashboardStatistics_PASSED_20261211_111150.png
+2026-12-11 11:11:50 INFO  BaseTest:93 - Test Passed: testDashboardStatistics
+2026-12-11 11:11:50 INFO  DriverManager:93 - WebDriver closed and removed
+2026-12-11 11:11:50 INFO  BaseTest:102 - Browser closed for test: testDashboardStatistics
+2026-12-11 11:11:50 INFO  BaseTest:103 - ============================================
+2026-12-11 11:11:50 INFO  BaseTest:48 - ============================================
+2026-12-11 11:11:50 INFO  BaseTest:49 - Starting test: testUpdateExpense
+2026-12-11 11:11:50 INFO  BaseTest:50 - ============================================
+2026-12-11 11:11:50 INFO  DriverManager:29 - WebDriver initialized for browser: chrome
+2026-12-11 11:11:51 DEBUG BasePage:101 - Page loaded completely
+2026-12-11 11:11:51 INFO  BasePage:40 - Navigated to login page: http://localhost:3000
+2026-12-11 11:11:51 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: email]
+2026-12-11 11:11:51 INFO  BasePage:61 - Entered text 'kirthishshetty@gmail.com' into element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: email]
+2026-12-11 11:11:51 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: password]
+2026-12-11 11:11:51 INFO  BasePage:61 - Entered text 'Kir@9560' into element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: password]
+2026-12-11 11:11:51 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: button[type='submit']]
+2026-12-11 11:11:51 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: button[type='submit']]
+2026-12-11 11:11:51 INFO  BasePage:64 - Clicked login button
+2026-12-11 11:11:53 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: a.action-btn]
+2026-12-11 11:12:03 INFO  BasePage:51 - Clicked on element: Proxy element for: DefaultElementLocator 'By.cssSelector: a.action-btn'
+2026-12-11 11:12:03 INFO  BasePage:67 - Clicked Add Expense button
+2026-12-11 11:12:04 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: title]
+2026-12-11 11:12:04 INFO  BasePage:61 - Entered text 'Expense to Update - 1796967724540' into element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: title]
+2026-12-11 11:12:04 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: amount]
+2026-12-11 11:12:04 INFO  BasePage:61 - Entered text '100.00' into element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: amount]
+2026-12-11 11:12:04 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: category]
+2026-12-11 11:12:04 INFO  BasePage:79 - Selected category: Food
+2026-12-11 11:12:04 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: date]
+2026-12-11 11:12:04 INFO  BasePage:61 - Entered text '2024-12-08' into element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: date]
+2026-12-11 11:12:04 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: description]
+2026-12-11 11:12:04 INFO  BasePage:61 - Entered text 'Original expense' into element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> id: description]
+2026-12-11 11:12:04 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: button[type='submit']]
+2026-12-11 11:12:04 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: button[type='submit']]
+2026-12-11 11:12:04 INFO  BasePage:104 - Clicked submit button
+2026-12-11 11:12:04 INFO  BasePage:118 - Added expense: Expense to Update - 1796967724540
+2026-12-11 11:12:06 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> link text: My Wallet]
+2026-12-11 11:12:06 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> link text: My Wallet]
+2026-12-11 11:12:06 INFO  BasePage:128 - Navigated to Expenses page
+2026-12-11 11:12:08 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: .btn-edit]
+2026-12-11 11:12:08 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: .btn-edit]
+2026-12-11 11:12:08 INFO  BasePage:78 - Clicked edit button for expense at index: 0
+2026-12-11 11:12:10 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: input[name='title']]
+2026-12-11 11:12:10 INFO  BasePage:61 - Entered text 'Updated Expense - 1796967729998' into element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: input[name='title']]
+2026-12-11 11:12:10 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: input[name='amount']]
+2026-12-11 11:12:10 INFO  BasePage:61 - Entered text '200.00' into element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: input[name='amount']]
+2026-12-11 11:12:10 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: select[name='category']]
+2026-12-11 11:12:10 INFO  BasePage:93 - Updated category to: Transportation
+2026-12-11 11:12:10 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: textarea[name='description']]
+2026-12-11 11:12:10 INFO  BasePage:61 - Entered text 'Updated expense' into element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: textarea[name='description']]
+2026-12-11 11:12:10 INFO  BasePage:132 - Updated expense with new values
+2026-12-11 11:12:10 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: .btn-save]
+2026-12-11 11:12:10 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (090779648faf138088ea5c3a4ef8f5f7)] -> css selector: .btn-save]
+2026-12-11 11:12:10 INFO  BasePage:118 - Clicked update button
+2026-12-11 11:12:12 INFO  BaseTest:241 - Expense updated from: Expense to Update - 1796967724540 to: Updated Expense - 1796967729998
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:11:50 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 11, 2026 11:11:50 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.109. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testDeleteExpense" classname="com.expensetracker.tests.ExpenseTrackerTests" time="32.24">
+    <system-out><![CDATA[2026-12-11 11:12:12 INFO  ScreenshotUtil:42 - Screenshot captured: screenshots/testUpdateExpense_PASSED_20261211_111212.png
+2026-12-11 11:12:12 INFO  BaseTest:93 - Test Passed: testUpdateExpense
+2026-12-11 11:12:12 INFO  DriverManager:93 - WebDriver closed and removed
+2026-12-11 11:12:12 INFO  BaseTest:102 - Browser closed for test: testUpdateExpense
+2026-12-11 11:12:12 INFO  BaseTest:103 - ============================================
+2026-12-11 11:12:12 INFO  BaseTest:48 - ============================================
+2026-12-11 11:12:12 INFO  BaseTest:49 - Starting test: testDeleteExpense
+2026-12-11 11:12:12 INFO  BaseTest:50 - ============================================
+2026-12-11 11:12:13 INFO  DriverManager:29 - WebDriver initialized for browser: chrome
+2026-12-11 11:12:13 DEBUG BasePage:101 - Page loaded completely
+2026-12-11 11:12:13 INFO  BasePage:40 - Navigated to login page: http://localhost:3000
+2026-12-11 11:12:13 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: email]
+2026-12-11 11:12:13 INFO  BasePage:61 - Entered text 'kirthishshetty@gmail.com' into element: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: email]
+2026-12-11 11:12:13 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: password]
+2026-12-11 11:12:13 INFO  BasePage:61 - Entered text 'Kir@9560' into element: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: password]
+2026-12-11 11:12:13 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> css selector: button[type='submit']]
+2026-12-11 11:12:13 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> css selector: button[type='submit']]
+2026-12-11 11:12:13 INFO  BasePage:64 - Clicked login button
+2026-12-11 11:12:16 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> css selector: a.action-btn]
+2026-12-11 11:12:26 INFO  BasePage:51 - Clicked on element: Proxy element for: DefaultElementLocator 'By.cssSelector: a.action-btn'
+2026-12-11 11:12:26 INFO  BasePage:67 - Clicked Add Expense button
+2026-12-11 11:12:27 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: title]
+2026-12-11 11:12:27 INFO  BasePage:61 - Entered text 'Expense to Delete - 1796967747101' into element: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: title]
+2026-12-11 11:12:27 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: amount]
+2026-12-11 11:12:27 INFO  BasePage:61 - Entered text '50.00' into element: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: amount]
+2026-12-11 11:12:27 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: category]
+2026-12-11 11:12:27 INFO  BasePage:79 - Selected category: Entertainment
+2026-12-11 11:12:27 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: date]
+2026-12-11 11:12:27 INFO  BasePage:61 - Entered text '2024-12-08' into element: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: date]
+2026-12-11 11:12:27 DEBUG BasePage:42 - Element is visible: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: description]
+2026-12-11 11:12:27 INFO  BasePage:61 - Entered text 'Expense for deletion' into element: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> id: description]
+2026-12-11 11:12:27 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> css selector: button[type='submit']]
+2026-12-11 11:12:27 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> css selector: button[type='submit']]
+2026-12-11 11:12:27 INFO  BasePage:104 - Clicked submit button
+2026-12-11 11:12:27 INFO  BasePage:118 - Added expense: Expense to Delete - 1796967747101
+2026-12-11 11:12:29 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> link text: My Wallet]
+2026-12-11 11:12:29 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> link text: My Wallet]
+2026-12-11 11:12:29 INFO  BasePage:128 - Navigated to Expenses page
+2026-12-11 11:12:31 DEBUG BasePage:34 - Element is clickable: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> css selector: .btn-delete]
+2026-12-11 11:12:31 INFO  BasePage:51 - Clicked on element: [[ChromeDriver: chrome on mac (501defc6fe5f7a8dcc8bb2be7f267c17)] -> css selector: .btn-delete]
+2026-12-11 11:12:31 INFO  BasePage:90 - Clicked delete button for expense at index: 0
+2026-12-11 11:12:31 INFO  BasePage:94 - Accepted delete confirmation dialog
+2026-12-11 11:12:45 INFO  BaseTest:320 - Expense deleted: Expense to Delete - 1796967747101
+]]></system-out>
+    <system-err><![CDATA[Dec 11, 2026 11:12:13 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 11, 2026 11:12:13 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.109. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.15.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

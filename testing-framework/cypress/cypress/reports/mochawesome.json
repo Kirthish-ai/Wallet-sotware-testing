@@ -1,0 +1,128 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 2,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-12-09T05:36:28.855Z",
+    "end": "2026-12-09T05:37:03.474Z",
+    "duration": 34619,
+    "testsRegistered": 2,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "b1c29606-ad1f-47ad-af9c-b5674ef45262",
+      "title": "",
+      "fullFile": "cypress/e2e/expense-tracker.cy.js",
+      "file": "cypress/e2e/expense-tracker.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "e5d13594-e613-4cf5-bda9-514f0418b751",
+          "title": "Expense Tracker - End-to-End User Journey",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Complete User Journey: Login → Add Expense → View Dashboard → Update → Delete",
+              "fullTitle": "Expense Tracker - End-to-End User Journey Complete User Journey: Login → Add Expense → View Dashboard → Update → Delete",
+              "timedOut": null,
+              "duration": 31536,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Step 1: Visit the application\ncy.log('**Step 1: Navigate to application**');\ncy.visit('/');\ncy.url().should('include', 'localhost:3000');\n// Take screenshot of login page\ncy.screenshot('01-login-page');\n// Step 2: Login with valid credentials\ncy.log('**Step 2: Login with valid credentials**');\ncy.get('#email').should('be.visible').type(validUser.email);\ncy.get('#password').should('be.visible').type(validUser.password);\ncy.get('button[type=\"submit\"]').should('be.visible').click();\n// Wait for dashboard to load\ncy.url().should('include', '/dashboard', {\n  timeout: 10000\n});\ncy.log('✓ Login successful - Redirected to dashboard');\ncy.screenshot('02-dashboard-loaded');\n// Step 3: Verify dashboard elements\ncy.log('**Step 3: Verify dashboard elements**');\ncy.contains('Dashboard', {\n  timeout: 5000\n}).should('be.visible');\ncy.get('.stat-card').should('exist');\ncy.log('✓ Dashboard statistics displayed');\ncy.screenshot('03-dashboard-statistics');\n// Step 4: Navigate to Add Expense\ncy.log('**Step 4: Add a new expense**');\ncy.contains('a', '➕ Add Expense').should('be.visible').click();\ncy.wait(1000);\n// Fill in expense details\ncy.get('#title').should('be.visible').type(testExpense.title);\ncy.get('#amount').should('be.visible').clear().type(testExpense.amount);\ncy.get('#category').should('be.visible').select(testExpense.category);\ncy.get('#date').should('be.visible').type(testExpense.date);\ncy.get('#description').should('be.visible').type(testExpense.description);\ncy.screenshot('04-expense-form-filled');\n// Submit the expense\ncy.get('button[type=\"submit\"]').should('be.visible').click();\ncy.wait(2000);\ncy.log('✓ Expense added successfully');\ncy.screenshot('05-expense-added');\n// Step 5: Navigate to Expenses list\ncy.log('**Step 5: View expenses list**');\ncy.contains('a', 'My Wallet').should('be.visible').click();\ncy.wait(2000);\ncy.url().should('include', '/expenses');\n// Verify expense appears in the list\ncy.get('.expense-card').should('have.length.at.least', 1);\ncy.log('✓ Expenses list displayed');\ncy.screenshot('06-expenses-list');\n// Step 6: Update the expense\ncy.log('**Step 6: Update the expense**');\ncy.contains('button', 'Edit').first().should('be.visible').click();\ncy.wait(1000);\n// Update expense details\nconst updatedTitle = `Updated Expense - ${Date.now()}`;\ncy.get('input[name=\"title\"]').should('be.visible').clear().type(updatedTitle);\ncy.get('input[name=\"amount\"]').should('be.visible').clear().type('350.00');\ncy.screenshot('07-expense-update-form');\ncy.contains('button', 'Save').should('be.visible').click();\ncy.wait(2000);\ncy.log('✓ Expense updated successfully');\ncy.screenshot('08-expense-updated');\n// Step 7: Delete the expense\ncy.log('**Step 7: Delete the expense**');\ncy.url().should('include', '/expenses');\n// Get initial count\ncy.get('.expense-card').then($items => {\n  const initialCount = $items.length;\n  cy.log(`Initial expense count: ${initialCount}`);\n  // Click delete button\n  cy.contains('button', 'Delete').first().should('be.visible').click();\n  cy.wait(2000);\n  // Handle alert if present\n  cy.on('window:confirm', () => true);\n  // Reload page to see updated count\n  cy.reload();\n  cy.wait(2000);\n  cy.log('✓ Expense deleted successfully');\n  cy.screenshot('09-expense-deleted');\n});\n// Step 8: Verify dashboard updated\ncy.log('**Step 8: Return to dashboard**');\ncy.contains('a', 'Dashboard').should('be.visible').click();\ncy.wait(2000);\ncy.url().should('include', '/dashboard');\ncy.screenshot('10-final-dashboard');\n// Step 9: Logout\ncy.log('**Step 9: Logout**');\ncy.contains('Logout').should('be.visible').click();\ncy.wait(1000);\ncy.url().should('not.include', '/dashboard');\ncy.log('✓ Logout successful');\ncy.screenshot('11-logged-out');\ncy.log('✅ **Complete user journey test passed successfully!**');",
+              "err": {},
+              "uuid": "4a31bf1f-de60-45f0-b70c-da8dca898c00",
+              "parentUUID": "e5d13594-e613-4cf5-bda9-514f0418b751",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "should verify all required form fields on Add Expense page",
+              "fullTitle": "Expense Tracker - End-to-End User Journey should verify all required form fields on Add Expense page",
+              "timedOut": null,
+              "duration": 2960,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.log('**Verifying form validation**');\n// Login\ncy.visit('/');\ncy.get('#email').type(validUser.email);\ncy.get('#password').type(validUser.password);\ncy.get('button[type=\"submit\"]').click();\ncy.url().should('include', '/dashboard', {\n  timeout: 10000\n});\n// Navigate to Add Expense\ncy.contains('a', '➕ Add Expense').click();\ncy.wait(1000);\n// Verify form fields exist\ncy.get('#title').should('exist');\ncy.get('#amount').should('exist');\ncy.get('#category').should('exist');\ncy.get('#date').should('exist');\ncy.get('#description').should('exist');\ncy.get('button[type=\"submit\"]').should('exist');\ncy.screenshot('form-validation-check');\ncy.log('✓ All form fields verified');",
+              "err": {},
+              "uuid": "3f3e928c-76cd-4f0a-851e-b1a22b8e1160",
+              "parentUUID": "e5d13594-e613-4cf5-bda9-514f0418b751",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "4a31bf1f-de60-45f0-b70c-da8dca898c00",
+            "3f3e928c-76cd-4f0a-851e-b1a22b8e1160"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 34496,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true,
+        "charts": true,
+        "reportPageTitle": "Expense Tracker - Cypress Test Report",
+        "embeddedScreenshots": true,
+        "inlineAssets": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

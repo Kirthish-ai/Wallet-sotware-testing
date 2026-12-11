@@ -1,0 +1,401 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796970118152,179,POST - Register User,201,Created,Scenario 1: User Registration Load 1-1,text,true,,454,311,1,3,http://localhost:5001/api/register,177,0,11
+1796970118152,181,POST - Login User,200,OK,Scenario 2: User Login Load 2-1,text,true,,683,251,1,3,http://localhost:5001/api/login,181,0,11
+1796970118152,315,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-1,text,true,,683,239,1,3,http://localhost:5001/api/login,314,0,11
+1796970118332,199,POST - Register User,201,Created,Scenario 1: User Registration Load 1-1,text,true,,454,311,1,3,http://localhost:5001/api/register,199,0,0
+1796970118346,185,POST - Login User,200,OK,Scenario 2: User Login Load 2-1,text,true,,683,251,1,3,http://localhost:5001/api/login,185,0,0
+1796970118467,66,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-1,text,true,,598,641,1,3,http://localhost:5001/api/expenses,66,0,0
+1796970118532,132,POST - Login User,200,OK,Scenario 2: User Login Load 2-1,text,true,,683,251,1,3,http://localhost:5001/api/login,132,0,0
+1796970118531,197,POST - Register User,201,Created,Scenario 1: User Registration Load 1-1,text,true,,454,311,1,3,http://localhost:5001/api/register,197,0,0
+1796970118533,195,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-1,text,true,,683,239,1,3,http://localhost:5001/api/login,195,0,0
+1796970118665,132,POST - Login User,200,OK,Scenario 2: User Login Load 2-1,text,true,,683,251,1,4,http://localhost:5001/api/login,132,0,0
+1796970118729,68,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-1,text,true,,598,641,2,4,http://localhost:5001/api/expenses,68,0,0
+1796970118729,261,POST - Register User,201,Created,Scenario 1: User Registration Load 1-1,text,true,,454,311,1,5,http://localhost:5001/api/register,261,0,0
+1796970118798,192,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-1,text,true,,683,239,2,5,http://localhost:5001/api/login,192,0,0
+1796970118798,193,POST - Login User,200,OK,Scenario 2: User Login Load 2-1,text,true,,683,251,2,5,http://localhost:5001/api/login,193,0,0
+1796970118798,261,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-2,text,true,,683,239,2,5,http://localhost:5001/api/login,261,0,1
+1796970118991,132,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-1,text,true,,598,641,2,5,http://localhost:5001/api/expenses,132,0,0
+1796970118991,198,POST - Login User,200,OK,Scenario 2: User Login Load 2-1,text,true,,683,251,2,6,http://localhost:5001/api/login,198,0,0
+1796970118877,376,POST - Login User,200,OK,Scenario 2: User Login Load 2-2,text,true,,683,251,2,6,http://localhost:5001/api/login,376,0,1
+1796970119060,327,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-2,text,true,,598,641,2,6,http://localhost:5001/api/expenses,327,0,0
+1796970119189,199,POST - Login User,200,OK,Scenario 2: User Login Load 2-1,text,true,,683,251,2,6,http://localhost:5001/api/login,199,0,0
+1796970118991,396,POST - Register User,201,Created,Scenario 1: User Registration Load 1-1,text,true,,454,311,2,6,http://localhost:5001/api/register,395,0,0
+1796970119123,265,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-1,text,true,,683,239,2,6,http://localhost:5001/api/login,265,0,0
+1796970119254,197,POST - Login User,200,OK,Scenario 2: User Login Load 2-2,text,true,,683,251,2,5,http://localhost:5001/api/login,197,0,0
+1796970119389,323,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-1,text,true,,597,640,3,7,http://localhost:5001/api/expenses,323,0,0
+1796970119124,588,POST - Register User,201,Created,Scenario 1: User Registration Load 1-2,text,true,,454,311,1,7,http://localhost:5001/api/register,588,0,0
+1796970119452,260,POST - Login User,200,OK,Scenario 2: User Login Load 2-2,text,true,,683,251,3,7,http://localhost:5001/api/login,260,0,0
+1796970119388,326,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-2,text,true,,683,239,3,7,http://localhost:5001/api/login,325,0,0
+1796970119389,326,POST - Login User,200,OK,Scenario 2: User Login Load 2-1,text,true,,683,251,3,7,http://localhost:5001/api/login,326,0,0
+1796970119462,315,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-3,text,true,,683,239,3,7,http://localhost:5001/api/login,315,0,1
+1796970119715,193,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-2,text,true,,597,640,3,7,http://localhost:5001/api/expenses,193,0,0
+1796970119713,325,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-1,text,true,,683,239,3,7,http://localhost:5001/api/login,325,0,0
+1796970119713,325,POST - Login User,200,OK,Scenario 2: User Login Load 2-2,text,true,,683,251,3,7,http://localhost:5001/api/login,325,0,0
+1796970119716,388,POST - Login User,200,OK,Scenario 2: User Login Load 2-1,text,true,,683,251,3,7,http://localhost:5001/api/login,388,0,0
+1796970119623,481,POST - Login User,200,OK,Scenario 2: User Login Load 2-3,text,true,,683,251,3,7,http://localhost:5001/api/login,481,0,0
+1796970120039,65,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-1,text,true,,598,641,3,7,http://localhost:5001/api/expenses,65,0,0
+1796970119778,458,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-3,text,true,,598,641,3,8,http://localhost:5001/api/expenses,458,0,0
+1796970119714,522,POST - Register User,201,Created,Scenario 1: User Registration Load 1-2,text,true,,454,311,2,8,http://localhost:5001/api/register,522,0,0
+1796970120038,198,POST - Login User,200,OK,Scenario 2: User Login Load 2-2,text,true,,683,251,3,8,http://localhost:5001/api/login,198,0,0
+1796970119909,328,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-2,text,true,,683,239,3,8,http://localhost:5001/api/login,328,0,0
+1796970120105,262,POST - Login User,200,OK,Scenario 2: User Login Load 2-1,text,true,,683,251,3,8,http://localhost:5001/api/login,261,0,0
+1796970120105,262,POST - Login User,200,OK,Scenario 2: User Login Load 2-3,text,true,,683,251,3,8,http://localhost:5001/api/login,262,0,0
+1796970120238,260,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-2,text,true,,598,641,3,8,http://localhost:5001/api/expenses,260,0,0
+1796970120236,262,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-3,text,true,,683,239,3,8,http://localhost:5001/api/login,262,0,0
+1796970120237,326,POST - Login User,200,OK,Scenario 2: User Login Load 2-2,text,true,,683,251,3,8,http://localhost:5001/api/login,326,0,0
+1796970120499,129,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-3,text,true,,597,640,3,8,http://localhost:5001/api/expenses,129,0,0
+1796970120236,651,POST - Register User,201,Created,Scenario 1: User Registration Load 1-2,text,true,,454,311,2,9,http://localhost:5001/api/register,651,0,0
+1796970120119,768,POST - Register User,201,Created,Scenario 1: User Registration Load 1-3,text,true,,454,311,2,9,http://localhost:5001/api/register,768,0,1
+1796970120368,519,POST - Login User,200,OK,Scenario 2: User Login Load 2-3,text,true,,683,251,3,9,http://localhost:5001/api/login,519,0,0
+1796970120499,388,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-2,text,true,,683,239,4,9,http://localhost:5001/api/login,388,0,0
+1796970120130,758,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-4,text,true,,683,239,4,9,http://localhost:5001/api/login,758,0,1
+1796970120564,323,POST - Login User,200,OK,Scenario 2: User Login Load 2-2,text,true,,683,251,3,9,http://localhost:5001/api/login,323,0,0
+1796970120629,392,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-3,text,true,,683,239,4,9,http://localhost:5001/api/login,392,0,0
+1796970120375,646,POST - Login User,200,OK,Scenario 2: User Login Load 2-4,text,true,,683,251,3,9,http://localhost:5001/api/login,646,0,1
+1796970120889,133,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-4,text,true,,598,641,4,9,http://localhost:5001/api/expenses,133,0,0
+1796970120889,260,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-2,text,true,,598,641,4,11,http://localhost:5001/api/expenses,260,0,0
+1796970120889,485,POST - Login User,200,OK,Scenario 2: User Login Load 2-2,text,true,,683,251,4,11,http://localhost:5001/api/login,485,0,0
+1796970120889,485,POST - Login User,200,OK,Scenario 2: User Login Load 2-3,text,true,,683,251,4,11,http://localhost:5001/api/login,485,0,0
+1796970120797,578,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-5,text,true,,683,239,4,11,http://localhost:5001/api/login,578,0,1
+1796970121022,554,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-3,text,true,,598,641,5,12,http://localhost:5001/api/expenses,554,0,0
+1796970120888,688,POST - Register User,201,Created,Scenario 1: User Registration Load 1-2,text,true,,454,311,3,12,http://localhost:5001/api/register,688,0,0
+1796970120889,687,POST - Register User,201,Created,Scenario 1: User Registration Load 1-3,text,true,,454,311,3,12,http://localhost:5001/api/register,687,0,0
+1796970121023,554,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-4,text,true,,683,239,5,12,http://localhost:5001/api/login,554,0,0
+1796970121022,555,POST - Login User,200,OK,Scenario 2: User Login Load 2-4,text,true,,683,251,4,12,http://localhost:5001/api/login,555,0,0
+1796970121150,427,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-2,text,true,,683,239,5,12,http://localhost:5001/api/login,427,0,0
+1796970121375,439,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-5,text,true,,597,640,5,12,http://localhost:5001/api/expenses,439,0,0
+1796970121576,239,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-3,text,true,,683,239,5,12,http://localhost:5001/api/login,239,0,0
+1796970121374,441,POST - Login User,200,OK,Scenario 2: User Login Load 2-3,text,true,,683,251,4,12,http://localhost:5001/api/login,441,0,0
+1796970121815,79,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-3,text,true,,598,641,5,13,http://localhost:5001/api/expenses,79,0,0
+1796970121579,454,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-4,text,true,,597,640,5,13,http://localhost:5001/api/expenses,454,0,0
+1796970121579,522,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-2,text,true,,597,640,5,13,http://localhost:5001/api/expenses,522,0,0
+1796970121123,1048,POST - Register User,201,Created,Scenario 1: User Registration Load 1-4,text,true,,454,311,4,14,http://localhost:5001/api/register,1047,0,1
+1796970121374,797,POST - Login User,200,OK,Scenario 2: User Login Load 2-2,text,true,,683,251,5,14,http://localhost:5001/api/login,796,0,0
+1796970121814,358,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-5,text,true,,683,239,5,14,http://localhost:5001/api/login,358,0,0
+1796970121816,356,POST - Login User,200,OK,Scenario 2: User Login Load 2-3,text,true,,683,251,5,14,http://localhost:5001/api/login,356,0,0
+1796970121579,728,POST - Login User,200,OK,Scenario 2: User Login Load 2-4,text,true,,683,251,5,14,http://localhost:5001/api/login,728,0,0
+1796970121126,1181,POST - Login User,200,OK,Scenario 2: User Login Load 2-5,text,true,,683,251,5,14,http://localhost:5001/api/login,1181,0,1
+1796970122173,267,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-5,text,true,,598,641,5,14,http://localhost:5001/api/expenses,266,0,0
+1796970121579,1060,POST - Register User,201,Created,Scenario 1: User Registration Load 1-2,text,true,,454,311,4,15,http://localhost:5001/api/register,1060,0,0
+1796970121579,1060,POST - Register User,201,Created,Scenario 1: User Registration Load 1-3,text,true,,454,311,4,15,http://localhost:5001/api/register,1060,0,0
+1796970121894,745,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-3,text,true,,683,239,5,15,http://localhost:5001/api/login,745,0,0
+1796970122173,467,POST - Login User,200,OK,Scenario 2: User Login Load 2-3,text,true,,683,251,6,14,http://localhost:5001/api/login,467,0,0
+1796970122034,607,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-4,text,true,,683,239,5,14,http://localhost:5001/api/login,607,0,0
+1796970122171,535,POST - Login User,200,OK,Scenario 2: User Login Load 2-2,text,true,,683,251,6,14,http://localhost:5001/api/login,535,0,0
+1796970121465,1242,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-6,text,true,,683,239,5,14,http://localhost:5001/api/login,1242,0,2
+1796970122641,66,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-3,text,true,,598,641,5,14,http://localhost:5001/api/expenses,66,0,0
+1796970122642,200,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-4,text,true,,598,641,5,13,http://localhost:5001/api/expenses,200,0,0
+1796970122171,868,POST - Register User,201,Created,Scenario 1: User Registration Load 1-4,text,true,,454,311,3,13,http://localhost:5001/api/register,868,0,0
+1796970122641,399,POST - Login User,200,OK,Scenario 2: User Login Load 2-3,text,true,,683,251,5,13,http://localhost:5001/api/login,399,0,0
+1796970122440,600,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-5,text,true,,683,239,5,13,http://localhost:5001/api/login,600,0,0
+1796970122308,732,POST - Login User,200,OK,Scenario 2: User Login Load 2-4,text,true,,683,251,5,13,http://localhost:5001/api/login,732,0,0
+1796970122308,733,POST - Login User,200,OK,Scenario 2: User Login Load 2-5,text,true,,683,251,5,13,http://localhost:5001/api/login,733,0,0
+1796970121872,1234,POST - Login User,200,OK,Scenario 2: User Login Load 2-6,text,true,,683,251,5,13,http://localhost:5001/api/login,1234,0,1
+1796970123040,130,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-5,text,true,,598,641,5,14,http://localhost:5001/api/expenses,130,0,0
+1796970122707,658,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-6,text,true,,597,640,5,14,http://localhost:5001/api/expenses,658,0,0
+1796970122639,727,POST - Register User,201,Created,Scenario 1: User Registration Load 1-3,text,true,,454,311,4,14,http://localhost:5001/api/register,727,0,0
+1796970123040,326,POST - Login User,200,OK,Scenario 2: User Login Load 2-3,text,true,,683,251,5,14,http://localhost:5001/api/login,326,0,0
+1796970122842,525,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-4,text,true,,683,239,5,14,http://localhost:5001/api/login,525,0,0
+1796970123041,327,POST - Login User,200,OK,Scenario 2: User Login Load 2-4,text,true,,683,251,5,14,http://localhost:5001/api/login,327,0,0
+1796970123041,328,POST - Login User,200,OK,Scenario 2: User Login Load 2-5,text,true,,683,251,5,14,http://localhost:5001/api/login,328,0,0
+1796970123368,261,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-4,text,true,,597,640,6,16,http://localhost:5001/api/expenses,261,0,0
+1796970122124,1830,POST - Register User,201,Created,Scenario 1: User Registration Load 1-5,text,true,,454,311,4,16,http://localhost:5001/api/register,1830,0,0
+1796970123040,914,POST - Register User,201,Created,Scenario 1: User Registration Load 1-4,text,true,,454,311,4,16,http://localhost:5001/api/register,914,0,0
+1796970123367,587,POST - Login User,200,OK,Scenario 2: User Login Load 2-3,text,true,,683,251,6,16,http://localhost:5001/api/login,587,0,0
+1796970123171,784,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-5,text,true,,683,239,6,15,http://localhost:5001/api/login,784,0,0
+1796970123369,586,POST - Login User,200,OK,Scenario 2: User Login Load 2-5,text,true,,683,251,5,15,http://localhost:5001/api/login,586,0,0
+1796970123369,586,POST - Login User,200,OK,Scenario 2: User Login Load 2-4,text,true,,683,251,5,15,http://localhost:5001/api/login,586,0,0
+1796970123366,590,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-6,text,true,,683,239,6,15,http://localhost:5001/api/login,590,0,0
+1796970123107,849,POST - Login User,200,OK,Scenario 2: User Login Load 2-6,text,true,,683,251,5,15,http://localhost:5001/api/login,849,0,0
+1796970122129,1894,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-7,text,true,,683,239,6,15,http://localhost:5001/api/login,1894,0,0
+1796970123955,68,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-5,text,true,,597,640,6,15,http://localhost:5001/api/expenses,68,0,0
+1796970123956,265,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-6,text,true,,598,641,7,18,http://localhost:5001/api/expenses,265,0,0
+1796970123366,985,POST - Register User,201,Created,Scenario 1: User Registration Load 1-3,text,true,,454,311,5,18,http://localhost:5001/api/register,985,0,0
+1796970123630,721,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-4,text,true,,683,239,7,18,http://localhost:5001/api/login,721,0,0
+1796970123955,397,POST - Login User,200,OK,Scenario 2: User Login Load 2-4,text,true,,683,251,6,18,http://localhost:5001/api/login,397,0,0
+1796970123956,396,POST - Login User,200,OK,Scenario 2: User Login Load 2-5,text,true,,683,251,6,17,http://localhost:5001/api/login,396,0,0
+1796970123956,397,POST - Login User,200,OK,Scenario 2: User Login Load 2-6,text,true,,683,251,6,17,http://localhost:5001/api/login,397,0,0
+1796970122626,1859,POST - Login User,200,OK,Scenario 2: User Login Load 2-7,text,true,,683,251,6,17,http://localhost:5001/api/login,1859,0,1
+1796970124352,199,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-4,text,true,,598,641,7,17,http://localhost:5001/api/expenses,199,0,0
+1796970124024,790,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-7,text,true,,598,641,7,17,http://localhost:5001/api/expenses,790,0,0
+1796970123954,926,POST - Register User,201,Created,Scenario 1: User Registration Load 1-5,text,true,,454,311,4,18,http://localhost:5001/api/register,926,0,0
+1796970123954,927,POST - Register User,201,Created,Scenario 1: User Registration Load 1-4,text,true,,454,311,4,18,http://localhost:5001/api/register,927,0,0
+1796970124024,857,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-5,text,true,,683,239,7,18,http://localhost:5001/api/login,857,0,0
+1796970124352,530,POST - Login User,200,OK,Scenario 2: User Login Load 2-4,text,true,,683,251,7,18,http://localhost:5001/api/login,530,0,0
+1796970124353,529,POST - Login User,200,OK,Scenario 2: User Login Load 2-5,text,true,,683,251,7,18,http://localhost:5001/api/login,529,0,0
+1796970124221,662,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-6,text,true,,683,239,7,18,http://localhost:5001/api/login,662,0,0
+1796970124353,531,POST - Login User,200,OK,Scenario 2: User Login Load 2-6,text,true,,683,251,7,18,http://localhost:5001/api/login,531,0,0
+1796970122799,2085,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-8,text,true,,683,239,7,18,http://localhost:5001/api/login,2085,0,1
+1796970124881,4,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-5,text,true,,598,641,7,18,http://localhost:5001/api/expenses,4,0,0
+1796970124814,200,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-7,text,true,,683,239,6,17,http://localhost:5001/api/login,200,0,0
+1796970124486,528,POST - Login User,200,OK,Scenario 2: User Login Load 2-7,text,true,,683,251,7,17,http://localhost:5001/api/login,528,0,0
+1796970125014,197,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-7,text,true,,597,640,6,18,http://localhost:5001/api/expenses,197,0,0
+1796970124883,525,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-6,text,true,,598,641,6,18,http://localhost:5001/api/expenses,525,0,0
+1796970124885,588,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-8,text,true,,598,641,7,19,http://localhost:5001/api/expenses,588,0,0
+1796970124881,657,POST - Register User,201,Created,Scenario 1: User Registration Load 1-5,text,true,,454,311,5,19,http://localhost:5001/api/register,657,0,0
+1796970123124,2414,POST - Register User,201,Created,Scenario 1: User Registration Load 1-6,text,true,,454,311,5,19,http://localhost:5001/api/register,2414,0,1
+1796970124881,657,POST - Register User,201,Created,Scenario 1: User Registration Load 1-4,text,true,,454,311,5,19,http://localhost:5001/api/register,657,0,0
+1796970125014,525,POST - Login User,200,OK,Scenario 2: User Login Load 2-7,text,true,,683,251,7,18,http://localhost:5001/api/login,525,0,0
+1796970124882,657,POST - Login User,200,OK,Scenario 2: User Login Load 2-4,text,true,,683,251,7,18,http://localhost:5001/api/login,657,0,0
+1796970124883,657,POST - Login User,200,OK,Scenario 2: User Login Load 2-5,text,true,,683,251,7,18,http://localhost:5001/api/login,657,0,0
+1796970124884,656,POST - Login User,200,OK,Scenario 2: User Login Load 2-6,text,true,,683,251,7,18,http://localhost:5001/api/login,656,0,0
+1796970123373,2168,POST - Login User,200,OK,Scenario 2: User Login Load 2-8,text,true,,683,251,7,18,http://localhost:5001/api/login,2168,0,0
+1796970125213,588,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-7,text,true,,683,239,7,19,http://localhost:5001/api/login,588,0,0
+1796970125408,394,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-6,text,true,,683,239,7,19,http://localhost:5001/api/login,394,0,0
+1796970125473,329,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-8,text,true,,683,239,7,19,http://localhost:5001/api/login,329,0,0
+1796970123466,2403,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-9,text,true,,683,239,7,19,http://localhost:5001/api/login,2403,0,0
+1796970125802,67,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-7,text,true,,598,641,7,19,http://localhost:5001/api/expenses,67,0,0
+1796970125802,68,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-6,text,true,,598,641,7,19,http://localhost:5001/api/expenses,68,0,0
+1796970125802,69,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-8,text,true,,598,641,7,19,http://localhost:5001/api/expenses,69,0,0
+1796970125538,656,POST - Register User,201,Created,Scenario 1: User Registration Load 1-6,text,true,,454,311,5,21,http://localhost:5001/api/register,656,0,0
+1796970125540,654,POST - Login User,200,OK,Scenario 2: User Login Load 2-7,text,true,,683,251,8,21,http://localhost:5001/api/login,654,0,0
+1796970125540,654,POST - Login User,200,OK,Scenario 2: User Login Load 2-4,text,true,,683,251,8,21,http://localhost:5001/api/login,654,0,0
+1796970125540,721,POST - Login User,200,OK,Scenario 2: User Login Load 2-5,text,true,,683,251,7,20,http://localhost:5001/api/login,721,0,0
+1796970125541,720,POST - Login User,200,OK,Scenario 2: User Login Load 2-6,text,true,,683,251,7,20,http://localhost:5001/api/login,720,0,0
+1796970125541,720,POST - Login User,200,OK,Scenario 2: User Login Load 2-8,text,true,,683,251,7,20,http://localhost:5001/api/login,720,0,0
+1796970125870,920,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-9,text,true,,597,640,8,21,http://localhost:5001/api/expenses,920,0,0
+1796970125538,1352,POST - Register User,201,Created,Scenario 1: User Registration Load 1-5,text,true,,454,311,5,22,http://localhost:5001/api/register,1352,0,0
+1796970124123,2767,POST - Register User,201,Created,Scenario 1: User Registration Load 1-7,text,true,,454,311,5,22,http://localhost:5001/api/register,2767,0,1
+1796970125870,1020,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-7,text,true,,683,239,9,22,http://localhost:5001/api/login,1020,0,0
+1796970125871,1020,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-6,text,true,,683,239,9,22,http://localhost:5001/api/login,1020,0,0
+1796970125871,1020,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-8,text,true,,683,239,9,22,http://localhost:5001/api/login,1020,0,0
+1796970126194,698,POST - Login User,200,OK,Scenario 2: User Login Load 2-7,text,true,,683,251,8,22,http://localhost:5001/api/login,698,0,0
+1796970126262,630,POST - Login User,200,OK,Scenario 2: User Login Load 2-5,text,true,,683,251,8,22,http://localhost:5001/api/login,630,0,0
+1796970126262,631,POST - Login User,200,OK,Scenario 2: User Login Load 2-6,text,true,,683,251,8,22,http://localhost:5001/api/login,631,0,0
+1796970126262,631,POST - Login User,200,OK,Scenario 2: User Login Load 2-8,text,true,,683,251,8,22,http://localhost:5001/api/login,631,0,0
+1796970124123,2835,POST - Login User,200,OK,Scenario 2: User Login Load 2-9,text,true,,683,251,8,22,http://localhost:5001/api/login,2835,0,1
+1796970126891,68,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-7,text,true,,598,641,9,22,http://localhost:5001/api/expenses,68,0,0
+1796970126891,68,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-6,text,true,,598,641,9,22,http://localhost:5001/api/expenses,68,0,0
+1796970126892,68,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-8,text,true,,597,640,9,22,http://localhost:5001/api/expenses,68,0,0
+1796970126194,1166,POST - Register User,201,Created,Scenario 1: User Registration Load 1-6,text,true,,454,311,6,23,http://localhost:5001/api/register,1166,0,0
+1796970126892,468,POST - Login User,200,OK,Scenario 2: User Login Load 2-7,text,true,,683,251,9,23,http://localhost:5001/api/login,468,0,0
+1796970126893,468,POST - Login User,200,OK,Scenario 2: User Login Load 2-5,text,true,,683,251,9,23,http://localhost:5001/api/login,468,0,0
+1796970126893,468,POST - Login User,200,OK,Scenario 2: User Login Load 2-6,text,true,,683,251,9,23,http://localhost:5001/api/login,468,0,0
+1796970126894,468,POST - Login User,200,OK,Scenario 2: User Login Load 2-8,text,true,,683,251,8,22,http://localhost:5001/api/login,468,0,0
+1796970126790,573,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-9,text,true,,683,239,8,22,http://localhost:5001/api/login,572,0,0
+1796970124132,3364,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-10,text,true,,683,239,9,23,http://localhost:5001/api/login,3364,0,1
+1796970127363,461,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-9,text,true,,598,641,9,23,http://localhost:5001/api/expenses,461,0,0
+1796970126891,1067,POST - Register User,201,Created,Scenario 1: User Registration Load 1-7,text,true,,454,311,6,24,http://localhost:5001/api/register,1067,0,0
+1796970126891,1067,POST - Register User,201,Created,Scenario 1: User Registration Load 1-5,text,true,,454,311,6,24,http://localhost:5001/api/register,1067,0,0
+1796970126959,1000,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-7,text,true,,683,239,9,24,http://localhost:5001/api/login,1000,0,0
+1796970126960,999,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-8,text,true,,683,239,9,23,http://localhost:5001/api/login,999,0,0
+1796970127361,599,POST - Login User,200,OK,Scenario 2: User Login Load 2-7,text,true,,683,251,9,23,http://localhost:5001/api/login,599,0,0
+1796970127362,598,POST - Login User,200,OK,Scenario 2: User Login Load 2-6,text,true,,683,251,9,23,http://localhost:5001/api/login,598,0,0
+1796970127363,597,POST - Login User,200,OK,Scenario 2: User Login Load 2-8,text,true,,683,251,9,23,http://localhost:5001/api/login,597,0,0
+1796970126959,1002,POST - Login User,200,OK,Scenario 2: User Login Load 2-9,text,true,,683,251,9,23,http://localhost:5001/api/login,1002,0,0
+1796970124797,3229,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-11,text,true,,683,239,9,23,http://localhost:5001/api/login,3229,0,1
+1796970127959,68,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-7,text,true,,598,641,9,23,http://localhost:5001/api/expenses,68,0,0
+1796970127960,67,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-8,text,true,,598,641,9,23,http://localhost:5001/api/expenses,67,0,0
+1796970127497,854,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-10,text,true,,599,642,8,22,http://localhost:5001/api/expenses,854,0,0
+1796970127361,1056,POST - Register User,201,Created,Scenario 1: User Registration Load 1-6,text,true,,454,311,5,22,http://localhost:5001/api/register,1056,0,0
+1796970127960,458,POST - Login User,200,OK,Scenario 2: User Login Load 2-7,text,true,,683,251,9,22,http://localhost:5001/api/login,458,0,0
+1796970127960,458,POST - Login User,200,OK,Scenario 2: User Login Load 2-6,text,true,,683,251,9,22,http://localhost:5001/api/login,458,0,0
+1796970127961,457,POST - Login User,200,OK,Scenario 2: User Login Load 2-8,text,true,,683,251,9,22,http://localhost:5001/api/login,457,0,0
+1796970127824,595,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-9,text,true,,683,239,8,21,http://localhost:5001/api/login,594,0,0
+1796970127961,458,POST - Login User,200,OK,Scenario 2: User Login Load 2-9,text,true,,683,251,8,21,http://localhost:5001/api/login,458,0,0
+1796970124875,3612,POST - Login User,200,OK,Scenario 2: User Login Load 2-10,text,true,,683,251,8,21,http://localhost:5001/api/login,3612,0,1
+1796970128419,271,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-9,text,true,,598,641,8,22,http://localhost:5001/api/expenses,271,0,0
+1796970128027,802,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-11,text,true,,599,642,8,22,http://localhost:5001/api/expenses,802,0,0
+1796970127959,871,POST - Register User,201,Created,Scenario 1: User Registration Load 1-7,text,true,,454,311,5,22,http://localhost:5001/api/register,871,0,0
+1796970128027,803,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-8,text,true,,683,239,8,22,http://localhost:5001/api/login,803,0,0
+1796970128418,413,POST - Login User,200,OK,Scenario 2: User Login Load 2-7,text,true,,683,251,9,22,http://localhost:5001/api/login,413,0,0
+1796970128418,413,POST - Login User,200,OK,Scenario 2: User Login Load 2-8,text,true,,683,251,9,22,http://localhost:5001/api/login,413,0,0
+1796970128420,412,POST - Login User,200,OK,Scenario 2: User Login Load 2-9,text,true,,683,251,9,22,http://localhost:5001/api/login,412,0,0
+1796970128351,481,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-10,text,true,,683,239,8,22,http://localhost:5001/api/login,481,0,0
+1796970128831,132,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-8,text,true,,597,640,8,22,http://localhost:5001/api/expenses,132,0,0
+1796970128832,390,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-10,text,true,,599,642,7,21,http://localhost:5001/api/expenses,390,0,0
+1796970128418,998,POST - Register User,201,Created,Scenario 1: User Registration Load 1-6,text,true,,454,311,5,22,http://localhost:5001/api/register,998,0,0
+1796970125124,4292,POST - Register User,201,Created,Scenario 1: User Registration Load 1-8,text,true,,454,311,5,22,http://localhost:5001/api/register,4292,0,1
+1796970128831,585,POST - Login User,200,OK,Scenario 2: User Login Load 2-7,text,true,,683,251,10,22,http://localhost:5001/api/login,585,0,0
+1796970128832,585,POST - Login User,200,OK,Scenario 2: User Login Load 2-8,text,true,,683,251,10,21,http://localhost:5001/api/login,585,0,0
+1796970128691,726,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-9,text,true,,683,239,7,20,http://localhost:5001/api/login,726,0,0
+1796970128832,585,POST - Login User,200,OK,Scenario 2: User Login Load 2-9,text,true,,683,251,9,20,http://localhost:5001/api/login,585,0,0
+1796970128830,587,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-11,text,true,,683,239,7,20,http://localhost:5001/api/login,587,0,0
+1796970128488,929,POST - Login User,200,OK,Scenario 2: User Login Load 2-10,text,true,,683,251,9,20,http://localhost:5001/api/login,929,0,0
+1796970125467,4015,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-12,text,true,,683,239,7,20,http://localhost:5001/api/login,4015,0,1
+1796970129417,132,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-9,text,true,,598,641,7,20,http://localhost:5001/api/expenses,132,0,0
+1796970129418,265,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-11,text,true,,599,642,7,20,http://localhost:5001/api/expenses,265,0,0
+1796970128830,990,POST - Register User,201,Created,Scenario 1: User Registration Load 1-7,text,true,,454,311,4,20,http://localhost:5001/api/register,990,0,0
+1796970129417,403,POST - Login User,200,OK,Scenario 2: User Login Load 2-8,text,true,,683,251,9,20,http://localhost:5001/api/login,403,0,0
+1796970129417,404,POST - Login User,200,OK,Scenario 2: User Login Load 2-9,text,true,,683,251,9,20,http://localhost:5001/api/login,404,0,0
+1796970129222,599,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-10,text,true,,683,239,7,20,http://localhost:5001/api/login,599,0,0
+1796970129418,404,POST - Login User,200,OK,Scenario 2: User Login Load 2-10,text,true,,683,251,9,20,http://localhost:5001/api/login,404,0,0
+1796970125628,4261,POST - Login User,200,OK,Scenario 2: User Login Load 2-11,text,true,,683,251,9,20,http://localhost:5001/api/login,4261,0,0
+1796970129822,267,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-10,text,true,,599,642,7,20,http://localhost:5001/api/expenses,267,0,0
+1796970129483,742,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-12,text,true,,599,642,7,21,http://localhost:5001/api/expenses,742,0,0
+1796970129416,810,POST - Register User,201,Created,Scenario 1: User Registration Load 1-8,text,true,,454,311,4,21,http://localhost:5001/api/register,810,0,0
+1796970129821,405,POST - Login User,200,OK,Scenario 2: User Login Load 2-8,text,true,,683,251,10,21,http://localhost:5001/api/login,405,0,0
+1796970129549,677,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-9,text,true,,683,239,7,21,http://localhost:5001/api/login,677,0,0
+1796970129821,406,POST - Login User,200,OK,Scenario 2: User Login Load 2-9,text,true,,683,251,9,20,http://localhost:5001/api/login,406,0,0
+1796970129684,544,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-11,text,true,,683,239,7,20,http://localhost:5001/api/login,544,0,0
+1796970129823,405,POST - Login User,200,OK,Scenario 2: User Login Load 2-10,text,true,,683,251,9,20,http://localhost:5001/api/login,405,0,0
+1796970130227,134,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-9,text,true,,598,641,7,20,http://localhost:5001/api/expenses,134,0,0
+1796970130228,267,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-11,text,true,,599,642,6,19,http://localhost:5001/api/expenses,267,0,0
+1796970126123,4634,POST - Register User,201,Created,Scenario 1: User Registration Load 1-9,text,true,,454,311,4,19,http://localhost:5001/api/register,4634,0,1
+1796970129821,936,POST - Register User,201,Created,Scenario 1: User Registration Load 1-7,text,true,,454,311,4,19,http://localhost:5001/api/register,936,0,0
+1796970130227,530,POST - Login User,200,OK,Scenario 2: User Login Load 2-9,text,true,,683,251,9,19,http://localhost:5001/api/login,530,0,0
+1796970130089,669,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-10,text,true,,683,239,6,19,http://localhost:5001/api/login,669,0,0
+1796970130228,530,POST - Login User,200,OK,Scenario 2: User Login Load 2-10,text,true,,683,251,9,18,http://localhost:5001/api/login,530,0,0
+1796970130226,532,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-12,text,true,,683,239,6,18,http://localhost:5001/api/login,532,0,0
+1796970129890,869,POST - Login User,200,OK,Scenario 2: User Login Load 2-11,text,true,,683,251,9,18,http://localhost:5001/api/login,869,0,0
+1796970126134,4691,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-13,text,true,,683,239,6,18,http://localhost:5001/api/login,4691,0,1
+1796970130758,134,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-10,text,true,,599,642,6,19,http://localhost:5001/api/expenses,134,0,0
+1796970130759,264,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-12,text,true,,599,642,6,19,http://localhost:5001/api/expenses,264,0,0
+1796970130226,927,POST - Register User,201,Created,Scenario 1: User Registration Load 1-8,text,true,,454,311,3,19,http://localhost:5001/api/register,927,0,0
+1796970130758,395,POST - Login User,200,OK,Scenario 2: User Login Load 2-9,text,true,,683,251,10,19,http://localhost:5001/api/login,395,0,0
+1796970130495,659,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-11,text,true,,683,239,6,19,http://localhost:5001/api/login,659,0,0
+1796970130758,396,POST - Login User,200,OK,Scenario 2: User Login Load 2-10,text,true,,683,251,10,19,http://localhost:5001/api/login,396,0,0
+1796970130759,396,POST - Login User,200,OK,Scenario 2: User Login Load 2-11,text,true,,683,251,10,19,http://localhost:5001/api/login,396,0,0
+1796970126376,4844,POST - Login User,200,OK,Scenario 2: User Login Load 2-12,text,true,,683,251,10,19,http://localhost:5001/api/login,4844,0,1
+1796970131154,196,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-11,text,true,,599,642,6,19,http://localhost:5001/api/expenses,196,0,0
+1796970130826,721,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-13,text,true,,599,642,6,19,http://localhost:5001/api/expenses,721,0,0
+1796970130758,854,POST - Register User,201,Created,Scenario 1: User Registration Load 1-9,text,true,,454,311,3,19,http://localhost:5001/api/register,854,0,0
+1796970131154,458,POST - Login User,200,OK,Scenario 2: User Login Load 2-9,text,true,,683,251,10,19,http://localhost:5001/api/login,458,0,0
+1796970130892,721,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-10,text,true,,683,239,6,19,http://localhost:5001/api/login,721,0,0
+1796970131155,458,POST - Login User,200,OK,Scenario 2: User Login Load 2-10,text,true,,683,251,9,18,http://localhost:5001/api/login,458,0,0
+1796970131024,589,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-12,text,true,,683,239,6,18,http://localhost:5001/api/login,589,0,0
+1796970131155,459,POST - Login User,200,OK,Scenario 2: User Login Load 2-11,text,true,,683,251,9,18,http://localhost:5001/api/login,459,0,0
+1796970126802,4877,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-14,text,true,,683,239,6,19,http://localhost:5001/api/login,4877,0,0
+1796970131613,67,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-10,text,true,,599,642,6,19,http://localhost:5001/api/expenses,67,0,0
+1796970131614,212,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-12,text,true,,599,642,5,18,http://localhost:5001/api/expenses,211,0,0
+1796970131154,869,POST - Register User,201,Created,Scenario 1: User Registration Load 1-8,text,true,,454,311,3,18,http://localhost:5001/api/register,869,0,0
+1796970131351,672,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-11,text,true,,683,239,5,18,http://localhost:5001/api/login,672,0,0
+1796970131614,409,POST - Login User,200,OK,Scenario 2: User Login Load 2-10,text,true,,683,251,10,18,http://localhost:5001/api/login,409,0,0
+1796970131614,410,POST - Login User,200,OK,Scenario 2: User Login Load 2-11,text,true,,683,251,10,18,http://localhost:5001/api/login,410,0,0
+1796970131548,476,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-13,text,true,,683,239,5,18,http://localhost:5001/api/login,476,0,0
+1796970131221,803,POST - Login User,200,OK,Scenario 2: User Login Load 2-12,text,true,,683,251,10,18,http://localhost:5001/api/login,803,0,0
+1796970132023,132,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-11,text,true,,598,641,5,18,http://localhost:5001/api/expenses,132,0,0
+1796970132024,328,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-13,text,true,,599,642,4,17,http://localhost:5001/api/expenses,328,0,0
+1796970131680,736,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-14,text,true,,599,642,4,18,http://localhost:5001/api/expenses,736,0,0
+1796970131613,868,POST - Register User,201,Created,Scenario 1: User Registration Load 1-9,text,true,,454,311,3,18,http://localhost:5001/api/register,868,0,0
+1796970127123,5358,POST - Register User,201,Created,Scenario 1: User Registration Load 1-10,text,true,,456,313,3,18,http://localhost:5001/api/register,5358,0,1
+1796970132024,457,POST - Login User,200,OK,Scenario 2: User Login Load 2-10,text,true,,683,251,11,18,http://localhost:5001/api/login,457,0,0
+1796970131826,655,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-12,text,true,,683,239,4,18,http://localhost:5001/api/login,655,0,0
+1796970132024,458,POST - Login User,200,OK,Scenario 2: User Login Load 2-11,text,true,,683,251,11,18,http://localhost:5001/api/login,458,0,0
+1796970132024,458,POST - Login User,200,OK,Scenario 2: User Login Load 2-12,text,true,,683,251,11,18,http://localhost:5001/api/login,458,0,0
+1796970127126,5422,POST - Login User,200,OK,Scenario 2: User Login Load 2-13,text,true,,683,251,11,18,http://localhost:5001/api/login,5422,0,0
+1796970132482,133,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-12,text,true,,599,642,4,18,http://localhost:5001/api/expenses,133,0,0
+1796970132023,921,POST - Register User,201,Created,Scenario 1: User Registration Load 1-8,text,true,,454,311,3,18,http://localhost:5001/api/register,921,0,0
+1796970132481,463,POST - Login User,200,OK,Scenario 2: User Login Load 2-10,text,true,,683,251,11,18,http://localhost:5001/api/login,463,0,0
+1796970132482,462,POST - Login User,200,OK,Scenario 2: User Login Load 2-11,text,true,,683,251,11,18,http://localhost:5001/api/login,462,0,0
+1796970132352,593,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-13,text,true,,683,239,4,16,http://localhost:5001/api/login,593,0,0
+1796970132482,463,POST - Login User,200,OK,Scenario 2: User Login Load 2-12,text,true,,683,251,10,16,http://localhost:5001/api/login,463,0,0
+1796970132417,528,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-14,text,true,,683,239,4,16,http://localhost:5001/api/login,528,0,0
+1796970127466,5612,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-15,text,true,,683,239,4,16,http://localhost:5001/api/login,5612,0,1
+1796970132945,264,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-13,text,true,,599,642,4,16,http://localhost:5001/api/expenses,264,0,0
+1796970132946,329,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-14,text,true,,599,642,4,16,http://localhost:5001/api/expenses,329,0,0
+1796970132481,924,POST - Register User,201,Created,Scenario 1: User Registration Load 1-10,text,true,,456,313,2,16,http://localhost:5001/api/register,924,0,0
+1796970132481,924,POST - Register User,201,Created,Scenario 1: User Registration Load 1-9,text,true,,454,311,2,16,http://localhost:5001/api/register,924,0,0
+1796970132616,790,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-12,text,true,,683,239,4,16,http://localhost:5001/api/login,790,0,0
+1796970132945,461,POST - Login User,200,OK,Scenario 2: User Login Load 2-11,text,true,,683,251,10,16,http://localhost:5001/api/login,461,0,0
+1796970132946,460,POST - Login User,200,OK,Scenario 2: User Login Load 2-12,text,true,,683,251,10,16,http://localhost:5001/api/login,460,0,0
+1796970132548,858,POST - Login User,200,OK,Scenario 2: User Login Load 2-13,text,true,,683,251,10,16,http://localhost:5001/api/login,858,0,0
+1796970127876,5531,POST - Login User,200,OK,Scenario 2: User Login Load 2-14,text,true,,683,251,10,16,http://localhost:5001/api/login,5531,0,1
+1796970133406,1,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-12,text,true,,598,641,4,16,http://localhost:5001/api/expenses,1,0,0
+1796970133079,590,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-15,text,true,,599,642,3,15,http://localhost:5001/api/expenses,590,0,0
+1796970133210,525,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-13,text,true,,683,239,3,15,http://localhost:5001/api/login,525,0,0
+1796970133406,329,POST - Login User,200,OK,Scenario 2: User Login Load 2-11,text,true,,683,251,10,15,http://localhost:5001/api/login,329,0,0
+1796970133406,330,POST - Login User,200,OK,Scenario 2: User Login Load 2-12,text,true,,683,251,10,15,http://localhost:5001/api/login,330,0,0
+1796970133276,460,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-14,text,true,,683,239,3,15,http://localhost:5001/api/login,460,0,0
+1796970128624,5242,POST - Login User,200,OK,Scenario 2: User Login Load 2-15,text,true,,683,251,10,15,http://localhost:5001/api/login,5242,0,1
+1796970133736,196,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-13,text,true,,599,642,3,15,http://localhost:5001/api/expenses,196,0,0
+1796970133737,262,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-14,text,true,,598,641,3,15,http://localhost:5001/api/expenses,262,0,0
+1796970133406,854,POST - Register User,201,Created,Scenario 1: User Registration Load 1-10,text,true,,456,313,2,15,http://localhost:5001/api/register,854,0,0
+1796970133406,854,POST - Register User,201,Created,Scenario 1: User Registration Load 1-9,text,true,,454,311,2,15,http://localhost:5001/api/register,854,0,0
+1796970133736,524,POST - Login User,200,OK,Scenario 2: User Login Load 2-11,text,true,,683,251,10,15,http://localhost:5001/api/login,524,0,0
+1796970133736,524,POST - Login User,200,OK,Scenario 2: User Login Load 2-12,text,true,,683,251,10,14,http://localhost:5001/api/login,524,0,0
+1796970133669,592,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-15,text,true,,683,239,3,13,http://localhost:5001/api/login,592,0,0
+1796970133407,854,POST - Login User,200,OK,Scenario 2: User Login Load 2-13,text,true,,683,251,9,13,http://localhost:5001/api/login,854,0,0
+1796970133407,854,POST - Login User,200,OK,Scenario 2: User Login Load 2-14,text,true,,683,251,9,13,http://localhost:5001/api/login,854,0,0
+1796970129375,4887,POST - Login User,200,OK,Scenario 2: User Login Load 2-16,text,true,,683,251,9,13,http://localhost:5001/api/login,4887,0,1
+1796970134261,198,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-15,text,true,,598,641,3,13,http://localhost:5001/api/expenses,198,0,0
+1796970133933,723,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-13,text,true,,683,239,3,13,http://localhost:5001/api/login,723,0,0
+1796970134261,395,POST - Login User,200,OK,Scenario 2: User Login Load 2-12,text,true,,683,251,9,13,http://localhost:5001/api/login,395,0,0
+1796970134000,656,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-14,text,true,,683,239,3,13,http://localhost:5001/api/login,656,0,0
+1796970134261,396,POST - Login User,200,OK,Scenario 2: User Login Load 2-13,text,true,,683,251,9,13,http://localhost:5001/api/login,396,0,0
+1796970133867,790,POST - Login User,200,OK,Scenario 2: User Login Load 2-15,text,true,,683,251,9,13,http://localhost:5001/api/login,790,0,0
+1796970130126,4596,POST - Login User,200,OK,Scenario 2: User Login Load 2-17,text,true,,683,251,9,13,http://localhost:5001/api/login,4596,0,1
+1796970134656,67,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-13,text,true,,599,642,3,13,http://localhost:5001/api/expenses,67,0,0
+1796970134656,133,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-14,text,true,,598,641,2,12,http://localhost:5001/api/expenses,133,0,0
+1796970134260,920,POST - Register User,201,Created,Scenario 1: User Registration Load 1-10,text,true,,456,313,1,12,http://localhost:5001/api/register,920,0,0
+1796970134656,524,POST - Login User,200,OK,Scenario 2: User Login Load 2-12,text,true,,683,251,9,12,http://localhost:5001/api/login,524,0,0
+1796970134460,721,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-15,text,true,,683,239,2,12,http://localhost:5001/api/login,721,0,0
+1796970134657,524,POST - Login User,200,OK,Scenario 2: User Login Load 2-13,text,true,,683,251,9,12,http://localhost:5001/api/login,524,0,0
+1796970134657,524,POST - Login User,200,OK,Scenario 2: User Login Load 2-15,text,true,,683,251,9,12,http://localhost:5001/api/login,524,0,0
+1796970134261,921,POST - Login User,200,OK,Scenario 2: User Login Load 2-14,text,true,,683,251,9,12,http://localhost:5001/api/login,921,0,0
+1796970134262,920,POST - Login User,200,OK,Scenario 2: User Login Load 2-16,text,true,,683,251,9,12,http://localhost:5001/api/login,920,0,0
+1796970130876,4306,POST - Login User,200,OK,Scenario 2: User Login Load 2-18,text,true,,683,251,9,12,http://localhost:5001/api/login,4306,0,1
+1796970135181,134,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-15,text,true,,599,642,2,12,http://localhost:5001/api/expenses,134,0,0
+1796970135181,464,POST - Login User,200,OK,Scenario 2: User Login Load 2-12,text,true,,683,251,9,12,http://localhost:5001/api/login,464,0,0
+1796970134789,857,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-14,text,true,,683,239,2,12,http://localhost:5001/api/login,857,0,0
+1796970135181,465,POST - Login User,200,OK,Scenario 2: User Login Load 2-13,text,true,,683,251,9,12,http://localhost:5001/api/login,465,0,0
+1796970135181,465,POST - Login User,200,OK,Scenario 2: User Login Load 2-15,text,true,,683,251,8,11,http://localhost:5001/api/login,465,0,0
+1796970135182,465,POST - Login User,200,OK,Scenario 2: User Login Load 2-14,text,true,,683,251,8,11,http://localhost:5001/api/login,465,0,0
+1796970134723,924,POST - Login User,200,OK,Scenario 2: User Login Load 2-17,text,true,,683,251,8,11,http://localhost:5001/api/login,924,0,0
+1796970131622,4090,POST - Login User,200,OK,Scenario 2: User Login Load 2-19,text,true,,683,251,8,11,http://localhost:5001/api/login,4090,0,0
+1796970135646,66,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-14,text,true,,599,642,2,11,http://localhost:5001/api/expenses,66,0,0
+1796970135181,1055,POST - Register User,201,Created,Scenario 1: User Registration Load 1-10,text,true,,456,313,1,10,http://localhost:5001/api/register,1055,0,0
+1796970135316,921,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-15,text,true,,683,239,1,10,http://localhost:5001/api/login,921,0,0
+1796970135646,591,POST - Login User,200,OK,Scenario 2: User Login Load 2-13,text,true,,683,251,8,10,http://localhost:5001/api/login,591,0,0
+1796970135647,591,POST - Login User,200,OK,Scenario 2: User Login Load 2-15,text,true,,683,251,8,9,http://localhost:5001/api/login,591,0,0
+1796970135647,591,POST - Login User,200,OK,Scenario 2: User Login Load 2-14,text,true,,683,251,8,9,http://localhost:5001/api/login,591,0,0
+1796970135647,592,POST - Login User,200,OK,Scenario 2: User Login Load 2-17,text,true,,683,251,8,9,http://localhost:5001/api/login,592,0,0
+1796970135182,1057,POST - Login User,200,OK,Scenario 2: User Login Load 2-16,text,true,,683,251,8,9,http://localhost:5001/api/login,1057,0,0
+1796970135183,1056,POST - Login User,200,OK,Scenario 2: User Login Load 2-18,text,true,,683,251,8,9,http://localhost:5001/api/login,1056,0,0
+1796970132376,3863,POST - Login User,200,OK,Scenario 2: User Login Load 2-20,text,true,,683,251,8,9,http://localhost:5001/api/login,3863,0,1
+1796970136237,3,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-15,text,true,,599,642,1,9,http://localhost:5001/api/expenses,3,0,0
+1796970136237,197,POST - Login User,200,OK,Scenario 2: User Login Load 2-13,text,true,,683,251,8,9,http://localhost:5001/api/login,197,0,0
+1796970136239,195,POST - Login User,200,OK,Scenario 2: User Login Load 2-14,text,true,,683,251,8,9,http://localhost:5001/api/login,195,0,0
+1796970135713,722,POST - Login User,200,OK,Scenario 2: User Login Load 2-19,text,true,,683,251,8,9,http://localhost:5001/api/login,722,0,0
+1796970136240,584,POST - Login Before Add Expense,200,OK,Scenario 3: Add Expense Load 3-15,text,true,,683,239,1,9,http://localhost:5001/api/login,584,0,0
+1796970136239,585,POST - Login User,200,OK,Scenario 2: User Login Load 2-17,text,true,,683,251,8,9,http://localhost:5001/api/login,585,0,0
+1796970136239,586,POST - Login User,200,OK,Scenario 2: User Login Load 2-16,text,true,,683,251,8,9,http://localhost:5001/api/login,586,0,0
+1796970136239,586,POST - Login User,200,OK,Scenario 2: User Login Load 2-15,text,true,,683,251,8,9,http://localhost:5001/api/login,586,0,0
+1796970136240,585,POST - Login User,200,OK,Scenario 2: User Login Load 2-20,text,true,,683,251,8,9,http://localhost:5001/api/login,585,0,0
+1796970136240,585,POST - Login User,200,OK,Scenario 2: User Login Load 2-18,text,true,,683,251,8,9,http://localhost:5001/api/login,585,0,0
+1796970136824,2,POST - Add Expense,201,Created,Scenario 3: Add Expense Load 3-15,text,true,,599,642,1,9,http://localhost:5001/api/expenses,2,0,0
+1796970136824,328,POST - Login User,200,OK,Scenario 2: User Login Load 2-17,text,true,,683,251,8,8,http://localhost:5001/api/login,328,0,0
+1796970136825,327,POST - Login User,200,OK,Scenario 2: User Login Load 2-16,text,true,,683,251,8,8,http://localhost:5001/api/login,327,0,0
+1796970136435,718,POST - Login User,200,OK,Scenario 2: User Login Load 2-19,text,true,,683,251,8,8,http://localhost:5001/api/login,718,0,0
+1796970136435,718,POST - Login User,200,OK,Scenario 2: User Login Load 2-14,text,true,,683,251,8,8,http://localhost:5001/api/login,718,0,0
+1796970136435,718,POST - Login User,200,OK,Scenario 2: User Login Load 2-13,text,true,,683,251,8,8,http://localhost:5001/api/login,718,0,0
+1796970136825,525,POST - Login User,200,OK,Scenario 2: User Login Load 2-15,text,true,,683,251,8,8,http://localhost:5001/api/login,525,0,0
+1796970136826,524,POST - Login User,200,OK,Scenario 2: User Login Load 2-20,text,true,,683,251,8,8,http://localhost:5001/api/login,524,0,0
+1796970136826,525,POST - Login User,200,OK,Scenario 2: User Login Load 2-18,text,true,,683,251,8,8,http://localhost:5001/api/login,525,0,0
+1796970137153,531,POST - Login User,200,OK,Scenario 2: User Login Load 2-16,text,true,,683,251,8,8,http://localhost:5001/api/login,530,0,0
+1796970137153,531,POST - Login User,200,OK,Scenario 2: User Login Load 2-17,text,true,,683,251,8,8,http://localhost:5001/api/login,531,0,0
+1796970137153,531,POST - Login User,200,OK,Scenario 2: User Login Load 2-19,text,true,,683,251,8,8,http://localhost:5001/api/login,531,0,0
+1796970137153,532,POST - Login User,200,OK,Scenario 2: User Login Load 2-13,text,true,,683,251,8,8,http://localhost:5001/api/login,532,0,0
+1796970137153,532,POST - Login User,200,OK,Scenario 2: User Login Load 2-14,text,true,,683,251,8,8,http://localhost:5001/api/login,532,0,0
+1796970137351,530,POST - Login User,200,OK,Scenario 2: User Login Load 2-18,text,true,,683,251,7,7,http://localhost:5001/api/login,530,0,0
+1796970137351,530,POST - Login User,200,OK,Scenario 2: User Login Load 2-20,text,true,,683,251,7,7,http://localhost:5001/api/login,530,0,0
+1796970137351,530,POST - Login User,200,OK,Scenario 2: User Login Load 2-15,text,true,,683,251,7,7,http://localhost:5001/api/login,530,0,0
+1796970137684,460,POST - Login User,200,OK,Scenario 2: User Login Load 2-19,text,true,,683,251,7,7,http://localhost:5001/api/login,460,0,0
+1796970137684,460,POST - Login User,200,OK,Scenario 2: User Login Load 2-16,text,true,,683,251,7,7,http://localhost:5001/api/login,460,0,0
+1796970137684,460,POST - Login User,200,OK,Scenario 2: User Login Load 2-17,text,true,,683,251,7,7,http://localhost:5001/api/login,460,0,0
+1796970137685,460,POST - Login User,200,OK,Scenario 2: User Login Load 2-14,text,true,,683,251,7,7,http://localhost:5001/api/login,460,0,0
+1796970137882,461,POST - Login User,200,OK,Scenario 2: User Login Load 2-15,text,true,,683,251,7,7,http://localhost:5001/api/login,461,0,0
+1796970137881,462,POST - Login User,200,OK,Scenario 2: User Login Load 2-18,text,true,,683,251,7,7,http://localhost:5001/api/login,462,0,0
+1796970137882,461,POST - Login User,200,OK,Scenario 2: User Login Load 2-20,text,true,,683,251,7,7,http://localhost:5001/api/login,461,0,0
+1796970138144,464,POST - Login User,200,OK,Scenario 2: User Login Load 2-16,text,true,,683,251,7,7,http://localhost:5001/api/login,464,0,0
+1796970138144,464,POST - Login User,200,OK,Scenario 2: User Login Load 2-19,text,true,,683,251,7,7,http://localhost:5001/api/login,464,0,0
+1796970138145,464,POST - Login User,200,OK,Scenario 2: User Login Load 2-17,text,true,,683,251,7,7,http://localhost:5001/api/login,464,0,0
+1796970138145,464,POST - Login User,200,OK,Scenario 2: User Login Load 2-14,text,true,,683,251,7,7,http://localhost:5001/api/login,464,0,0
+1796970138344,459,POST - Login User,200,OK,Scenario 2: User Login Load 2-20,text,true,,683,251,6,6,http://localhost:5001/api/login,459,0,0
+1796970138343,460,POST - Login User,200,OK,Scenario 2: User Login Load 2-15,text,true,,683,251,6,6,http://localhost:5001/api/login,460,0,0
+1796970138343,461,POST - Login User,200,OK,Scenario 2: User Login Load 2-18,text,true,,683,251,6,6,http://localhost:5001/api/login,461,0,0
+1796970138609,391,POST - Login User,200,OK,Scenario 2: User Login Load 2-19,text,true,,683,251,5,5,http://localhost:5001/api/login,391,0,0
+1796970138609,391,POST - Login User,200,OK,Scenario 2: User Login Load 2-17,text,true,,683,251,5,5,http://localhost:5001/api/login,391,0,0
+1796970138609,392,POST - Login User,200,OK,Scenario 2: User Login Load 2-16,text,true,,683,251,5,5,http://localhost:5001/api/login,392,0,0
+1796970138804,329,POST - Login User,200,OK,Scenario 2: User Login Load 2-20,text,true,,683,251,5,5,http://localhost:5001/api/login,329,0,0
+1796970138804,329,POST - Login User,200,OK,Scenario 2: User Login Load 2-18,text,true,,683,251,5,5,http://localhost:5001/api/login,329,0,0
+1796970139001,325,POST - Login User,200,OK,Scenario 2: User Login Load 2-17,text,true,,683,251,5,5,http://localhost:5001/api/login,325,0,0
+1796970139000,326,POST - Login User,200,OK,Scenario 2: User Login Load 2-19,text,true,,683,251,5,5,http://localhost:5001/api/login,326,0,0
+1796970139001,326,POST - Login User,200,OK,Scenario 2: User Login Load 2-16,text,true,,683,251,4,4,http://localhost:5001/api/login,326,0,0
+1796970139134,320,POST - Login User,200,OK,Scenario 2: User Login Load 2-18,text,true,,683,251,3,3,http://localhost:5001/api/login,319,0,0
+1796970139134,320,POST - Login User,200,OK,Scenario 2: User Login Load 2-20,text,true,,683,251,3,3,http://localhost:5001/api/login,320,0,0
+1796970139326,191,POST - Login User,200,OK,Scenario 2: User Login Load 2-19,text,true,,683,251,3,3,http://localhost:5001/api/login,191,0,0
+1796970139454,194,POST - Login User,200,OK,Scenario 2: User Login Load 2-18,text,true,,683,251,3,3,http://localhost:5001/api/login,194,0,0
+1796970139454,194,POST - Login User,200,OK,Scenario 2: User Login Load 2-20,text,true,,683,251,3,3,http://localhost:5001/api/login,194,0,0
+1796970139518,194,POST - Login User,200,OK,Scenario 2: User Login Load 2-19,text,true,,683,251,2,2,http://localhost:5001/api/login,194,0,0
+1796970139649,131,POST - Login User,200,OK,Scenario 2: User Login Load 2-20,text,true,,683,251,1,1,http://localhost:5001/api/login,131,0,0
