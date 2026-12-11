@@ -53,6 +53,7 @@
         SELENIUM_DIR = "${PROJECT_DIR}/testing-framework/selenium-pom"
         CYPRESS_DIR = "${PROJECT_DIR}/testing-framework/cypress"
         JMETER_DIR = "${PROJECT_DIR}/testing-framework/jmeter"
+        PATH = "/Users/kirthishshetty/.nvm/versions/node/v22.18.0/bin:/opt/homebrew/bin:${env.PATH}"
     }
     
     stages {
@@ -61,7 +62,7 @@
                 echo '========================================='
                 echo 'Stage 1: Checkout - Using Local Project'
                 echo '========================================='
-                sh "ls -la ${PROJECT_DIR}"
+                sh "ls -la '${PROJECT_DIR}'"
             }
         }
         
